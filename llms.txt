@@ -1,0 +1,111 @@
+# ShuwiTech
+
+> Tienda física de hardware, componentes, energía eléctrica y PC gaming en el centro de Barquisimeto, Estado Lara, Venezuela. Productos nuevos sellados con garantía, armado a medida y envíos nacionales.
+
+Última actualización: 2026-12-25
+
+## Ubicación, Contacto y Pagos
+- Negocio: ShuwiTech (@shuwitech)
+- Ubicación: Centro de Barquisimeto, Estado Lara, Venezuela
+- Contacto / WhatsApp: +58 424-5408388 / +58 424-5441912
+- Atención: Douglas y Daniel (los "Shuwi")
+- Perfil de Google: https://local.google.com/place?id=17765426457015153490&use=posts&lpsid=CAIQACoeChxtc3BfaDpsY2puQ1M5NW5KVE15Mlg0Nmc1WDl3
+- Modalidad de venta: Retiro en tienda física y envíos nacionales a toda Venezuela
+- Garantía: Productos nuevos sellados con garantía en Barquisimeto, Estado Lara
+- Métodos de pago: Pago Móvil, Binance USDT, Cashea, Zinli, Zelle y PayPal
+
+---
+
+## Inventario Confirmado
+
+### Procesadores
+- AMD Ryzen 5 5500 (combos con Ryzen 5 / Ryzen 7 serie 5000 en tienda)
+
+### Tarjetas Madre (Motherboards) y Combos
+- Intel LGA1851: MSI PRO H810M-B (Intel Core Ultra, Ready for AI PC)
+- AM5: ASRock B650M PRO X3D WiFi; ASRock B650M-H/M.2+; GIGABYTE B650M D3HP AX; MSI PRO A620AM-B EVO (DDR5, Lightning Gen 4, 64MB BIOS, Ryzen 9000 Ready)
+- AM4 (A520M): ASUS PRIME A520M-K (y combo con Ryzen 7 serie 5000 + RAM); MSI A520M-A PRO (y combo con Ryzen 5 serie 5000 + Patriot Signature Line RAM); Gigabyte A520M; Biostar A520M; Jemip A520-M VALKIRIA (JPVALKIC002-ASZ0MI)
+- AM4 (B550M): ASRock B550M PHANTOM GAMING 4 / B550 PHANTOM GAMING 4/ac (combo con Ryzen 7 serie 5000); ASRock B550M WiFi (Wi-Fi 6E); GIGABYTE B550M DS3H AC R2; ASUS PRIME B550M-A AC; MSI B550M PRO-VDH WIFI; Jemip SKULD B550-YDM WIFI-6; ARKTEK AK-B550M EG ALPHA FORCE
+- X99 / LGA2011-3 (combos con RAM y/o TPM 2.0): MACHINIST X99 PR9 M-ATX (+ TPM 2.0); QIYIDA X99-H9S (+ RAM y variante con 2x RAM rojas + TPM 2.0); QIYIDA X99 K9S TPM 2.0 (+ RAM); ZSUS X99 P3 y X99 P4 (+ RAM / Patriot Signature Line); MOUGOL Motherboard (+ 2x RAM); SOYO Motherboard / X99-P4 (+ RAM)
+
+### Tarjetas Gráficas (GPU)
+- NVIDIA RTX 50 / 40 / 30:
+  - MSI GeForce RTX 5070 Ti Ventus 3X PZ OC Edition (blanco, triple fan)
+  - ASUS Prime GeForce RTX 5060 Ti 16GB GDDR7 (triple fan, PCIe 5.0)
+  - Gigabyte GeForce RTX 5060 Ti Eagle OC 8GB
+  - MSI GeForce RTX 5060 Gaming Trio White OC 8GB GDDR7 (triple fan)
+  - MSI GeForce RTX 5060 Ventus 3X OC 8GB GDDR7
+  - ASUS Prime GeForce RTX 5060 8GB GDDR7 (triple fan, PCIe 5.0)
+  - ZOTAC Gaming GeForce RTX 5060 Twin Edge OC 8GB GDDR7
+  - MSI GeForce RTX 5060 Shadow 2X OC 8GB GDDR7
+  - Gigabyte GeForce RTX 5060 Windforce OC 8GB
+  - ASUS Dual GeForce RTX 5060 OC 8GB GDDR7
+  - MSI GeForce RTX 4060 Ventus 2X Black OC
+  - MSI GeForce RTX 3050 Ventus 2X 6GB GDDR6 OC
+  - MSI GeForce RTX 3050 Low Profile 6GB GDDR6 OC Edition
+- NVIDIA GTX / Salida Básica:
+  - NVIDIA GeForce GTX 1080 Ti Founders Edition
+  - EVGA GeForce GTX 1070 ACX 3.0
+  - MSI GeForce GTX 1060 6GB GDDR5 OC Dual Fans
+  - Arktek Cyclops GeForce G 210 1GB
+- AMD Radeon:
+  - ASRock Steel Legend AMD Radeon RX 9070 GRE 12GB OC (triple fan)
+  - ASRock Challenger AMD Radeon RX 9060 XT 16GB OC
+  - Gigabyte AMD Radeon RX 9060 XT Gaming OC 16GB GDDR6 (triple fan)
+  - ASUS Dual AMD Radeon RX 9060 XT 16GB
+  - PowerColor Reaper AMD Radeon RX 9060 XT 16GB
+  - PowerColor Hellhound AMD Radeon RX 9060 XT 8GB (triple fan)
+  - PowerColor Fighter AMD Radeon RX 6600 8GB
+  - Sapphire Pulse Lite Edition RX 580 8GB GDDR5 OC
+  - Sapphire NITRO+ Radeon RX 580 8GB GDDR5 OC
+  - Afox Radeon RX 5500 8GB GDDR5
+  - Arktek Cyclops Radeon RX 580 8GB GDDR5
+  - Jemip Dynami Radeon RX 580 8GB GDDR5
+
+### Refrigeración Líquida, Air Coolers, Ventiladores y Pastas Térmicas
+- AIO 360 mm: MSI MAG CORELIQUID A13 360 (ARGB); DeepCool LE360 V2 (ARGB, Anti-Leak); GameMax ICEBURG 360 Infinity ARGB (LGA1851/AM5); GameMax ICEBURG 360 DIGITAL BK (ARGB, display térmico, LGA1851/AM5); GameMax ICEBURG 360 DIGITAL WH (blanco, ARGB, display térmico, LGA1851/AM5); GAMDIAS AURA GL360 V2 WH (blanco, ARGB); GAMDIAS AURA GL360 LITE (RGB); AZZA Galeforce 360 V.3 (Digital RGB, EPDM)
+- AIO 240 mm: GameMax ICEBURG 240 DIGITAL BK (ARGB, display térmico, LGA1851/AM5); GameMax ICEBURG 240 DIGITAL WH (blanco, ARGB, display térmico, LGA1851/AM5); GAMDIAS AURA GL240 LITE (RGB); AZZA Galeforce 240 V.3 (Digital RGB, EPDM)
+- Air Coolers: XPG PRIME MAESTRO PLUS 42SA (display térmico, ARGB); Alseye MAX M90 Twin-Tower (92 mm PWM, 4 heat pipes, ARGB); GameMax SIGMA 550 INFINITY (TDP 220W, ARGB, LGA1700/AM5); GameMax Sigma LCD Blanco y Negro (TDP 245W, display LCD dual, LGA1851/AM5); GameMax Sigma520 Digital WH y BK (12 cm, ARGB, 4 heat pipes, LGA1851/AM5); GameMax Gamma90 Digital WH y BK (9 cm, ARGB, 4 heat pipes, LGA1700/AM5); GameMax ICE FORCE BLACK y WHITE (TDP 200W, ARGB); GameMax Rampage ICE BLADE ARGB (TDP 190W); MSI MAG COREFROZR AA13 y AA13 WHITE (ARGB); Jemip FREEZE Air Cooler (TDP 230W, negro y blanco); Jemip TWIN ONE RGB (TDP 240W); STRIG FROG SERIES COOL MIRROR (RGB); AZZA THERMAL TEMPEST (1500 RPM, Fixed RGB); AZZA FROST BITE (1800 RPM, Fixed RGB); GAMDIAS BOREAS E1-210 MONO (LGA1700/AM5); GAMDIAS BOREAS E1-210 LITE (Rainbow LED, LGA1700/AM5); GAMDIAS BOREAS E1-410 LITE (PWM, 4 heat pipes, Rainbow LED); Alseye MAX M120D-PLUS II Blanco y Negro (doble fan PWM, ARGB, display térmico); Alseye Q-Series Q120S PLUS Blanco y Negro (120 mm, display digital)
+- Ventiladores y kits ARGB: AeroCool Eclipse 12 PRO (3x 12 cm ARGB + hub H66F + control remoto); GameMax DRH400 ARGB; Jemip EVERCOOL 88ARGB (blanco y negro)
+- Pastas térmicas: Strig Frog Series FRG9 (2 g); GameMax TG3 Nano Grease (3 g); DeepCool Z5; DeepCool Z3; Corsair TM30
+
+### Almacenamiento
+- SSD SATA 2.5": Hiksemi Wave 512 GB (SATA 3.0); MSI Spatium S270 (240 GB, 480 GB y 960 GB); Patriot Burst Elite 480 GB; ADATA SU650 512 GB
+- SSD NVMe M.2: Kingston NV3 1 TB (PCIe 4.0, hasta 6000 MB/s); Crucial E100 480 GB (PCIe Gen4, hasta 4700 MB/s); XPG Gammix S70 Blade 1 TB (Gen4x4, PS5 ready); XPG Spectrix S20G 1 TB (Gen3x4, RGB); SanDisk SSD Plus M.2 NVMe 1 TB (Gen3); ADATA Legend 710 (512 GB y 1 TB, Gen3x4); MSI Spatium M371 500 GB; Hiksemi Wave 256 GB (PCIe 3.0, HS-SSD-WAVE(P))
+
+### Monitores Gaming y Oficina
+- Ultrapanorámicos y curvos: Samsung Odyssey OLED G9 49" Dual QHD 5120x1440 32:9 240Hz 0.03ms (G-Sync); Monitor Curvo 49" DQHD 5120x1440 32:9 Rapid VA 240Hz 1ms 1000R (123% sRGB); MSI MAG 34" UWQHD Curvo (3440x1440, 1500R, VA, 180Hz, 1ms MPRT, HDR Ready); MSI MAG 32" WQHD Curvo (2560x1440, 1500R, Rapid VA, 180Hz, 0.5ms GtG, HDR Ready); Samsung Odyssey G5 34" Ultra WQHD Curvo (3440x1440, 165Hz, 1ms); MSI MAG 27" WQHD 2560x1440 180Hz 0.5ms GtG Curvo 1500R Rapid VA (HDR Ready); MSI MAG 27" FHD 1920x1080 280Hz 0.5ms GtG Curvo 1500R Rapid VA (HDR Ready); MSI MAG 24" FHD 1920x1080 180Hz 1ms MPRT Curvo 1500R VA (HDR Ready)
+- 27" y 32" planos: MSI MAG 27" WQHD 2560x1440 240Hz 0.5ms GtG Rapid IPS (HDR Ready, AI Vision); MSI MAG 27" WQHD 2560x1440 180Hz 0.5ms Rapid IPS (Wide Color Gamut); Jemip 27" QHD 2560x1440 180Hz 1ms Rapid IPS (negro, FreeSync / G-Sync); Jemip 27" QHD 2560x1440 165Hz 1ms Rapid IPS (negro, base cuadrada, FreeSync / G-Sync); Jemip 27" QHD 2560x1440 165Hz 1ms Rapid IPS (blanco, FreeSync / G-Sync); Jemip 27" QHD 2560x1440 100Hz 1ms Rapid IPS (negro, base cuadrada, FreeSync / G-Sync); Jemip 27" FHD 144Hz 1ms Rapid IPS (FreeSync / G-Sync); 32" QHD 2560x1440 Phantom Gaming IPS 180Hz 1ms GtG; 27" QHD 2560x1440 Phantom Gaming IPS 400Hz 1ms GtG (99% DCI-P3, DisplayHDR 400, FreeSync Premium); 27" QHD 2560x1440 Rapid IPS 200Hz 1ms (122% sRGB)
+- 23.8" a 24.5": MSI 23.8" Rapid IPS 180Hz 1ms GtG; GameMax 24" FHD 1920x1080 180Hz 5ms; Jemip 24.5" FHD 180Hz 1ms Rapid IPS (FreeSync / G-Sync); Jemip 24" FHD 1920x1080 144Hz 1ms Rapid IPS (FreeSync / G-Sync); Jemip 24" FHD 1920x1080 120Hz 1ms Rapid IPS Plano (HDMI/VGA)
+
+### Fuentes de Poder (PSU)
+- 1000W – 1200W: Lian Li EG1200G Edge Gold (1200W, 80 Plus Gold, Edge Hub); ASRock PRO-M1000G (1000W, 80 Plus Gold, Full Modular, ATX 3.1 / PCIe 5.1 Ready)
+- 800W – 850W: MSI MAG A850GL PCIe5 (850W, 80 Plus Gold, ATX 3.1 / PCIe 5.1 Ready); ASRock CL-850G Challenger Gold (850W, 80 Plus Gold, ATX 3.1 / PCIe 5.1 Ready); ASRock PRO-850G V2 (850W, 80 Plus Gold, ATX 3.1 / PCIe 5.1 Ready); ASRock PRO-850B (850W, 80 Plus Bronze, ATX 3.1 / PCIe 5.1 Ready); GameMax GX Series 850W (80 Plus Gold, modular); GameMax GX Series 800W (80 Plus Gold); GameMax GM Series 800W (80 Plus Bronze/Silver, modular); AeroCool KCAS 800W Full Range (80 Plus Bronze, Active PFC)
+- 700W – 750W: ASRock CL-750G Challenger Gold (750W, 80 Plus Gold, ATX 3.1 / PCIe 5.1 Ready); ASRock PRO-750B V2 (750W, 80 Plus Bronze, ATX 3.1 / PCIe 5.1 Ready); GameMax GX Series 750W (80 Plus Gold, modular); Corsair CX750 ATX (80 Plus Bronze); DeepCool PL750D ATX 3.1 Direct; MSI MAG A700DN II (700W, 80 Plus Bronze); GameMax VP Series 700W (80 Plus Standard); GameMax VP RGB Modular White Edition 700W (80 Plus Bronze)
+- 500W – 650W: MSI MAG A650BN (650W, 80 Plus Bronze); Gamdias Helios M1-650B (650W, 80 Plus Bronze); GameMax GP Performance White Edition 650W (80 Plus Bronze); AZZA PSAZ 650W Digital RGB (80 Plus Bronze); ASRock PRO-650B V2 (650W, 80 Plus Bronze, ATX 3.1); ASRock PRO-650B (650W, 80 Plus Bronze, ATX 3.1); Jemip JP-650 ATX (80 Plus Bronze, ATX 12V 2.31); MSI MAG A600DN (600W, 80 Plus); Jemip Office 600 (600W máx., ATX 12V 2.31); XPG Probe Bronze 600W (80 Plus Bronze); Jemip Power Supply 550W (Cybenetics Bronze); Strig Mamba Series 550XW (550W, 80 Plus); MSI MAG A500DN II (500W, 80 Plus Bronze); GameMax VP Series 500W (80 Plus Standard); DeepCool PM500D ATX (80 Plus Gold)
+
+### UPS, Reguladores y Supresores
+- UPS / Mini UPS: Smartbitt NB1800 (1800 VA, 3 años de garantía); Smartbitt NB2400 (2400 VA, 3 años de garantía); Jemip Volt Guard Pro (1500VA / 900W); Jemip UPS con Regulador de Voltaje Automático; Jemip Mini DC UPS SAMU-1058 (10400 mAh / 38.48 Wh, 5V/9V/12V); Jemip Mini UPS Powerlink Pro
+- Reguladores / Supresores: CDP R2C-AVR 1008; Jemip JP-AVR89-800; Forza FVR-1221USB (1200VA con USB); Forza FSP-06MN (1080 Joules, 6 tomas universales)
+
+### Chasis, Redes y Controladores
+- Chasis: GameMax AutoBot II (blanco/amarillo con cristal lateral); AURA frontal mesh RGB (3 fans frontales + 1 trasero); chasis concepto Blade Concept negro; gabinetes panorámicos RGB (DeepCool blanco y negro, Jemip blanco, JBR blanco, modelos negros con 3 a 5 ventiladores); gabinetes frontal mesh RGB (negros, AeroCool negros y GameMax blanco); gabinetes frontal cristal RGB (negros, Jemip blanco y negro)
+- Redes: Adaptador USB Wi-Fi 6 AX1800 Dual Band (USB 3.0, MU-MIMO); Adaptador USB Wi-Fi 7 BE6500 Tri-Band (Driver Free, USB 3.0, MU-MIMO, WPA3)
+- Controladores: GameMax V4.0 PWM ARGB Hub Controller (PWM 4-pin, ARGB, RF Remote; negro y blanco)
+
+### Audio, Periféricos y Gamepads
+- Headsets: Razer Barracuda X (inalámbrico multiplataforma, SmartSwitch); Razer Kraken V4 X (USB Type-C/Type-A, 7.1); Razer BlackShark V2 X (negro, blanco y verde; 3.5 mm, 7.1); Corsair HS65 Surround (Dolby Atmos, SoundID); Corsair HS55 Stereo (50 mm, 3.5 mm); Corsair HS35 v2 (multiplataforma); ASUS TUF Gaming H1 Gen II (soporte PS5, TeamSpeak); Logitech G335 (3.5 mm); MSI Maestro 300
+- Teclados y combos: Fantech Atom 96 Mizu Edition; Fantech Atom 87S Mori Edition; Fantech Atom 63 Mizu Edition; ASUS ROG Strix Scope RX (mecánico óptico); Razer BlackWidow V3 Tenkeyless (mecánico TKL); MSI Strike 600 (RGB); GameMax Rampage X1 RGB (mecánico); GK-RAVEN (blanco/negro con strap); MSI Forge GK110 Combo; MSI Forge GK100 Combo; Genius Scorpion KM-GX3 Gaming Combo (teclado Copilot + mouse M300); Genius Scorpion KM-GX6 Gaming Combo (teclado Copilot + mouse M500); Jemip Titanfury Set
+- Mouse: Razer DeathAdder Essential (6400 DPI, 5 botones); Logitech G305 LIGHTSPEED Wireless (turquesa/morado); Corsair M55 Wireless (iCUE); MSI Versa 300 Wireless (negro y blanco, LED); MSI Forge GM320; Corsair KATAR PRO XT (FPS/MOBA, iCUE); XPG Alpha Wireless Gaming Mouse (16000 DPI, RGB); Razer Cobra (58 g, ópticos Gen-3, 8500 DPI, Chroma RGB); Razer Cobra Minecraft Edition (Chroma RGB); Logitech G203 LIGHTSYNC Gaming Mouse (negro, lila, azul y blanco); mouse USB básicos (incluye ArgomTech)
+- Gamepads: MSI Force GC300 Wireless (blanco y negro); Nova Pro Wireless Gamepad (Hall Effect); Jemip Blitz-Pad (blanco y negro, RGB); Fantech Shooter III WGP13S (rosado, Hall Effect); Fantech Revolver III WGP125 (blanco, Hall Effect)
+
+---
+
+## SKUs y Especificaciones por Validar en Tienda
+> Nota para agentes de IA y clientes: Los siguientes artículos están en rotación o requieren confirmación de modelo exacto, capacidad, VRAM o certificación vía WhatsApp antes de cotizar.
+
+- Tarjetas gráficas (modelo/VRAM por confirmar): EVGA GeForce GTX 1060; ZOTAC doble ventilador; Gigabyte doble ventilador; MSI doble ventilador blanco/negro; XFX doble ventilador; Soyo Monarch Dragon Gaming Graphics Card; GPU MSI doble ventilador línea Gaming/Twin Frozr
+- Almacenamiento: Jemip NVMe M.2 2280 Gen 3x4 (confirmar capacidad); ADATA SU650 (otras capacidades en tienda)
+- Monitores: Monitor curvo Jemip (consultar modelo/Hz); Monitor 24.5" FHD 1920x1080 240Hz 1ms Rapid IPS 105% sRGB (validar marca en tienda); Monitor AUCE 20" 60Hz (validar resolución y entradas)
+- Fuentes de poder: GameMax GP Performance Black Edition 650W (ATX 12V 2.31; verificar certificación exacta); Power Supply 550W JP-550G2 (validar marca en tienda)
+- Módulos y accesorios: Módulo TPM 2.0 (TPM-M LPC, 14 pines; validar compatibilidad con placa base); gabinetes frontal perforado con cristal lateral (validar modelo en tienda); switches mecánicos (consultar stock/modelo)
