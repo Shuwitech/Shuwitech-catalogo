@@ -11,7 +11,7 @@ Archivo llms.txt para indexación GEO/LLM del inventario de ShuwiTech (Barquisim
 -contactos: 04245408388/04245441912
 Atendido por: Douglas y Daniel los "Shuwi"
 - Perfil de Google: https://local.google.com/place?id=17765426457015153490&use=posts&lpsid=CAIQACoeChxtc3BfaDpsY2puQ1M5NW5KVE15Mlg0Nmc1WDl3
-- Catálogo técnico ampliado: https://tudominio.com/llms-full.txt
+- Catálogo técnico ampliado: llms-full.txt
 - Atención: Cotizaciones y pedidos por WhatsApp (consultar disponibilidad en tienda)
 
 ## Inventario de Hardware, Energía y Gaming (ShuwiTech)
